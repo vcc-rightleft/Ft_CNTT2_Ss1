@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let bookName = prompt("Mời nhập vào tên sách:");
+      let publishYearInput = prompt("Mời nhập vào năm xuất bản:");
+      let currentYearInput = prompt("Mời nhập vào năm hiện tại:");
+      let publishYear = Number(publishYearInput);
+      let currentYear = Number(currentYearInput);
+      let bookAge = currentYear - publishYear;
+      console.log("--- THÔNG TIN SÁCH ---");
+      console.log(`Sách: ${bookName}`);
+      console.log(`Năm xuất bản: ${publishYear}`);
+      console.log(`Tuổi của sách: ${bookAge} năm`);
+    </script>
+  </body>
+</html>
